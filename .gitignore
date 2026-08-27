@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads and temporary generated reports
+uploads/
+reports_generated/
+
+# Models and checkpoints (except committed architecture templates)
+models/trained/*.pth
+data/sdnet2018/
+data/s2ds/
+data/dacl10k/
+
+# IDE / System
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+.pytest_cache/

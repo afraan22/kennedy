@@ -1,0 +1,17 @@
+torch
+torchvision
+opencv-python
+pillow
+numpy
+pandas
+scikit-learn
+flask
+flask-sqlalchemy
+flask-migrate
+flask-login
+python-dotenv
+werkzeug
+reportlab
+matplotlib
+requests
+pytest
